@@ -18,12 +18,7 @@ int main(){
 
     cout<<res*6<<endl;
 
-
-
-
   }
   
-
-
 }
 

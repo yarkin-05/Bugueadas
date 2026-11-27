@@ -5,9 +5,9 @@
   - el orden no **importa**
       (x,y) = (y,x)
 
-  coeficioente binomial
-
-     $$n! \div m!(n-m)!$$ 
+  - todas las combinacines tienen el mismo tamaño
+  
+  coeficioente binomial: $n! \div m!(n-m)!$
 
 
 
